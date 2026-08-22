@@ -8,7 +8,8 @@ function slugify(text) {
 
 fetch("data/wonders.json")
   .then((response) => response.json())
-  .then((wonderLists) => {
+  .then((data) => {
+    const wonderLists = data.lists;
     const allWonders = wonderLists.flatMap((list) => list.wonders);
     const total = allWonders.length;
     const visitedCount = allWonders.filter((wonder) => wonder.visited).length;

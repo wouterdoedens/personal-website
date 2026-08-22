@@ -1,7 +1,9 @@
 Promise.all([
   fetch("data/skills.json").then((response) => response.json()),
   fetch("data/certificates.json").then((response) => response.json()),
-]).then(([categories, certificates]) => {
+]).then(([skillsData, certificatesData]) => {
+  const categories = skillsData.categories;
+  const certificates = certificatesData.certificates;
   const container = document.getElementById("skillsSections");
 
   categories.forEach((category, index) => {

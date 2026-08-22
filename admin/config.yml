@@ -1,0 +1,108 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_library:
+  name: cloudinary
+  config:
+    cloud_name: "YOUR_CLOUDINARY_CLOUD_NAME"
+    api_key: "YOUR_CLOUDINARY_API_KEY"
+
+publish_mode: simple
+
+collections:
+  - name: "skills"
+    label: "Skills"
+    files:
+      - name: "skills"
+        label: "Skill Categories"
+        file: "data/skills.json"
+        fields:
+          - label: "Categories"
+            name: "categories"
+            widget: "list"
+            summary: "{{fields.heading}}"
+            fields:
+              - { label: "Anchor ID (lowercase, no spaces — matches the nav link)", name: "id", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Skills"
+                name: "skills"
+                widget: "list"
+                field: { label: "Skill", name: "skill", widget: "string" }
+
+  - name: "certificates"
+    label: "Certificates"
+    files:
+      - name: "certificates"
+        label: "Certificates"
+        file: "data/certificates.json"
+        fields:
+          - label: "Certificates"
+            name: "certificates"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Issuer", name: "issuer", widget: "string" }
+              - { label: "Date", name: "date", widget: "string", hint: "e.g. 2025-01" }
+              - { label: "Credential URL", name: "credentialUrl", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["computer", "other"]
+
+  - name: "projects"
+    label: "Projects"
+    files:
+      - name: "projects"
+        label: "Projects"
+        file: "data/projects.json"
+        fields:
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Image", name: "image", widget: "image" }
+              - label: "Tags"
+                name: "tags"
+                widget: "list"
+                field: { label: "Tag", name: "tag", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["personal", "family-friends"]
+              - { label: "GitHub URL", name: "githubUrl", widget: "string" }
+
+  - name: "wonders"
+    label: "World Wonders"
+    files:
+      - name: "wonders"
+        label: "Wonder Lists"
+        file: "data/wonders.json"
+        fields:
+          - label: "Lists"
+            name: "lists"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Anchor ID (lowercase, no spaces)", name: "id", widget: "string" }
+              - { label: "List Name", name: "name", widget: "string" }
+              - { label: "Color (hex, e.g. #2563eb) — solid, used once visited", name: "color", widget: "string" }
+              - { label: "Light Color (hex) — shown for not-yet-visited", name: "lightColor", widget: "string" }
+              - label: "Wonders"
+                name: "wonders"
+                widget: "list"
+                summary: "{{fields.name}}"
+                fields:
+                  - { label: "Name", name: "name", widget: "string" }
+                  - { label: "Country", name: "country", widget: "string" }
+                  - { label: "Location", name: "location", widget: "string" }
+                  - label: "Images"
+                    name: "images"
+                    widget: "list"
+                    field: { label: "Image", name: "image", widget: "image" }
+                  - { label: "Intro", name: "intro", widget: "text" }
+                  - { label: "Visited?", name: "visited", widget: "boolean", default: false }

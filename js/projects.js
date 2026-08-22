@@ -5,7 +5,8 @@ const CATEGORY_LABELS = {
 
 fetch("data/projects.json")
   .then((response) => response.json())
-  .then((projects) => {
+  .then((data) => {
+    const projects = data.projects;
     const grid = document.getElementById("projectsGrid");
 
     projects.forEach((project) => {
