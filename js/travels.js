@@ -22,6 +22,7 @@ fetch("data/wonders.json")
     wonderLists.forEach((list, index) => {
       const listVisited = list.wonders.filter((wonder) => wonder.visited).length;
       const markerHtml = `<span class="list-color-marker" style="background:${list.color}"></span>`;
+      const badgeHtml = list.honorableMention ? `<span class="honorable-badge">Honorable Mention</span>` : "";
 
       // one coloured segment per wonder list, sized by how many wonders it has
       const segment = document.createElement("div");
@@ -39,7 +40,7 @@ fetch("data/wonders.json")
       // notepad-style checklist block — all four of these are appended one after another
       const checklist = document.createElement("div");
       checklist.className = "wonder-checklist";
-      checklist.innerHTML = `<h3>${markerHtml}${list.name}<span class="checklist-count">${listVisited}/${list.wonders.length}</span></h3>`;
+      checklist.innerHTML = `<h3>${markerHtml}${badgeHtml}${list.name}<span class="checklist-count">${listVisited}/${list.wonders.length}</span></h3>`;
 
       const notepad = document.createElement("ul");
       notepad.className = "notepad-list";
@@ -52,7 +53,7 @@ fetch("data/wonders.json")
 
       const wrapper = document.createElement("div");
       wrapper.className = "container";
-      wrapper.innerHTML = `<h2>${markerHtml}${list.name}</h2>`;
+      wrapper.innerHTML = `<h2>${markerHtml}${badgeHtml}${list.name}</h2>`;
 
       const grid = document.createElement("div");
       grid.className = "wonders-grid";

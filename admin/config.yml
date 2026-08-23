@@ -5,8 +5,8 @@ backend:
 media_library:
   name: cloudinary
   config:
-    cloud_name: "YOUR_CLOUDINARY_CLOUD_NAME"
-    api_key: "YOUR_CLOUDINARY_API_KEY"
+    cloud_name: "t3car4b2"
+    api_key: "923452629919695"
 
 publish_mode: simple
 
@@ -92,6 +92,7 @@ collections:
               - { label: "List Name", name: "name", widget: "string" }
               - { label: "Color (hex, e.g. #2563eb) — solid, used once visited", name: "color", widget: "string" }
               - { label: "Light Color (hex) — shown for not-yet-visited", name: "lightColor", widget: "string" }
+              - { label: "Honorable Mention? (shown with a badge, meant for the last list)", name: "honorableMention", widget: "boolean", default: false, required: false }
               - label: "Wonders"
                 name: "wonders"
                 widget: "list"
