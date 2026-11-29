@@ -12,17 +12,20 @@ experience.html      Education + work, combined timeline
 skills.html           Skills + certificates (rendered from JSON)
 projects.html         Personal and family/friends projects (rendered from JSON)
 travels.html          Natural wonders tracker: progress, status list, detail cards (rendered from JSON)
+blog.html             Blog: post list + full text, all on one page (rendered from JSON)
 
 css/style.css        Shared styling for every page
 js/script.js          Shared interactivity: nav toggle, footer year (every page)
 js/skills.js           Fetches data/skills.json + data/certificates.json, renders skills.html
 js/projects.js          Fetches data/projects.json, renders projects.html
 js/travels.js           Fetches data/wonders.json, renders travels.html (progress bar, status list, cards)
+js/blog.js              Fetches data/posts.json, renders blog.html (newest first)
 
 data/skills.json       { categories: [...] } — skill categories + skills
 data/certificates.json { certificates: [...] } — name, issuer, date, credential link
 data/projects.json     { projects: [...] } — title, description, image, tags, category, GitHub link
 data/wonders.json      { lists: [...] } — 4 named wonder lists, each with its own colour + wonders[]
+data/posts.json        { posts: [...] } — title, date, excerpt, body (blank line = new paragraph)
 
 assets/               Images, downloadable CV PDF, etc.
 assets/projects/       Project thumbnail images (referenced from data/projects.json)
@@ -40,7 +43,25 @@ list. Every `js/*.js` fetch script reads that named key (e.g. `data.categories`)
 Every page shares the same header/nav and footer markup, copy-pasted into each `.html`
 file — plain HTML has no built-in way to share an "include" across files. Each page sets
 `class="active"` on its own nav link. If you add or rename a nav link, that change
-currently has to be made by hand in all five `.html` files.
+currently has to be made by hand in all six `.html` files.
+
+**Nav order is deliberate**: Intro → Blog → Travels → Projects → Experience → Skills.
+The site's main purpose is letting friends see what you're up to (no social media), so
+the personal/update content comes first; Experience/Skills (more résumé-flavored) comes
+last as background info rather than the main act. The Intro page's **"What I'm up to"**
+section (filled by `js/intro.js`) reinforces this — it surfaces your `currentStatus`
+field, the latest blog post, and your World Wonders progress right under the hero,
+before the static About text.
+
+**Why the blog is JSON+JS instead of a static site generator:** a real blog (separate
+URL per post, templates, markdown) usually calls for a tool like Eleventy/Astro/Hugo —
+but that needs Node.js installed to build and test locally, which wasn't available in
+the environment this was built in. `blog.html` follows the exact same pattern as
+Skills/Projects/Travels instead: no new tooling, fully testable with the same
+`python -m http.server` setup as everything else. The trade-off is every post lives on
+one page (listed, then full text further down) rather than getting its own URL. If the
+blog grows enough to want real per-post pages/SEO, that's the point to revisit a
+generator — Node.js would need to be installed first.
 
 ## Running locally
 
@@ -108,8 +129,8 @@ the admin UI itself before deploying — but the rest of the site (everything ou
 ## TODO before publishing
 
 - Replace all `[bracketed placeholder]` text across the `.html` files with real content.
-- Fill in `data/skills.json`, `data/certificates.json`, `data/projects.json`, and
-  `data/wonders.json` with real entries.
+- Fill in `data/skills.json`, `data/certificates.json`, `data/projects.json`,
+  `data/wonders.json`, and `data/posts.json` with real entries.
 - Add a real `assets/profile.jpg` (used in the Intro page hero) and real images to
   `assets/projects/` and `assets/wonders/`, updating the `image`/`images` fields in the
   matching JSON files — they currently point at placeholders that don't exist, so those

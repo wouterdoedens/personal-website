@@ -11,6 +11,35 @@ media_library:
 publish_mode: simple
 
 collections:
+  - name: "intro"
+    label: "Intro Page"
+    files:
+      - name: "intro"
+        label: "Intro Page"
+        file: "data/intro.json"
+        fields:
+          - { label: "Profile Photo", name: "profilePhoto", widget: "image" }
+          - { label: "Current Status (shown in \"What I'm up to\")", name: "currentStatus", widget: "string" }
+          - { label: "About Me Text", name: "aboutText", widget: "text" }
+          - { label: "CV File (PDF)", name: "cvFile", widget: "file" }
+
+  - name: "posts"
+    label: "Blog"
+    files:
+      - name: "posts"
+        label: "Posts"
+        file: "data/posts.json"
+        fields:
+          - label: "Posts"
+            name: "posts"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.date}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+              - { label: "Excerpt", name: "excerpt", widget: "text" }
+              - { label: "Body", name: "body", widget: "text", hint: "Separate paragraphs with a blank line." }
+
   - name: "skills"
     label: "Skills"
     files:

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Wouter Doedens</title>
+  <meta name="description" content="Blog posts by Wouter Doedens.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">Wouter Doedens</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Intro</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="travels.html">Travels</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li class="nav-dropdown">
+          <a href="experience.html">Experience</a>
+          <ul class="dropdown-menu">
+            <li><a href="experience.html#work">Work</a></li>
+            <li><a href="experience.html#education">Education</a></li>
+          </ul>
+        </li>
+        <li class="nav-dropdown">
+          <a href="skills.html">Skills</a>
+          <ul class="dropdown-menu">
+            <li><a href="skills.html#languages">Languages</a></li>
+            <li><a href="skills.html#computer">Computer</a></li>
+            <li><a href="skills.html#other">Other</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="section">
+      <div class="container">
+        <h1>Blog</h1>
+        <p>[A short line about what you write about here.]</p>
+
+        <ul class="post-list-card" id="postList">
+          <!-- filled in by js/blog.js: title, date, excerpt per post, linking down to the full post -->
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div id="postDetails">
+          <!-- filled in by js/blog.js: full post text, one <article> per post -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <p class="footer-contact">
+        <a href="mailto:you@example.com">you@example.com</a> ·
+        <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+        <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
+      <p>&copy; <span id="year"></span> Wouter Doedens. Built with plain HTML, CSS &amp; JS.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/blog.js"></script>
+</body>
+</html>

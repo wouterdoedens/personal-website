@@ -1,0 +1,6 @@
+{
+  "profilePhoto": "assets/profile.jpg",
+  "currentStatus": "[What you're up to right now — e.g. \"Currently in Lisbon for a few weeks\" or \"Learning Spanish\"]",
+  "aboutText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+  "cvFile": "assets/cv.pdf"
+}

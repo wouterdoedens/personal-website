@@ -1,0 +1,10 @@
+{
+  "posts": [
+    {
+      "title": "[First Post Title]",
+      "date": "2026-11-23",
+      "excerpt": "[One or two sentences teasing what this post is about.]",
+      "body": "[Write your post here.]\n\n[Separate paragraphs with a blank line — each one becomes its own paragraph on the page.]"
+    }
+  ]
+}
