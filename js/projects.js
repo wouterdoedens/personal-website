@@ -3,7 +3,7 @@ const CATEGORY_LABELS = {
   "family-friends": "For family & friends",
 };
 
-fetch("data/projects.json")
+fetch(`data/projects.json?t=${Date.now()}`)
   .then((response) => response.json())
   .then((data) => {
     const projects = data.projects;

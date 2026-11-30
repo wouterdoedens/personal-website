@@ -1,18 +1,39 @@
 {
   "certificates": [
     {
-      "name": "[Certificate Name]",
-      "issuer": "[Issuing Organization]",
-      "date": "2025-01",
-      "credentialUrl": "https://example.com/credential/123",
+      "name": "Microsoft Certified: Azure Fundamentals",
+      "issuer": "Microsoft",
+      "date": "June 10, 2026",
+      "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/WouterDoedens-9274/911B7B8D457BFB91?sharingId=F70E6CAD85CB68F6",
       "category": "computer"
     },
     {
-      "name": "[Certificate Name]",
-      "issuer": "[Issuing Organization]",
-      "date": "2024-06",
-      "credentialUrl": "https://example.com/credential/456",
-      "category": "other"
+      "name": "Microsoft Certified: Azure Data Fundamentals",
+      "issuer": "Microsoft",
+      "date": "January 18, 2026",
+      "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/WouterDoedens-9274/A0AFA62391F29BE0?sharingId=F70E6CAD85CB68F6",
+      "category": "computer"
+    },
+    {
+      "name": "Advanced First Aid for Adults and Children",
+      "issuer": "The Netherlands Red Cross — Zaanstreek-Waterland",
+      "date": "2026-06",
+      "credentialUrl": "",
+      "category": "practical"
+    },
+    {
+      "name": "PADI Open Water Diver",
+      "issuer": "PADI — certified by instructor Alexander Molodichenko",
+      "date": "2025-11",
+      "credentialUrl": "",
+      "category": "practical"
+    },
+    {
+      "name": "PADI Advanced Open Water Diver",
+      "issuer": "PADI — certified by Matias Emanuel Galdo, Pro Dive Cairns",
+      "date": "2026-11",
+      "credentialUrl": "",
+      "category": "practical"
     }
   ]
 }

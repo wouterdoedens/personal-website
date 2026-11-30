@@ -6,7 +6,7 @@ function slugify(text) {
     .replace(/(^-|-$)/g, "");
 }
 
-fetch("data/posts.json")
+fetch(`data/posts.json?t=${Date.now()}`)
   .then((response) => response.json())
   .then((data) => {
     const posts = [...data.posts].sort((a, b) => (a.date < b.date ? 1 : -1));

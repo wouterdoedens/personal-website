@@ -6,7 +6,7 @@ function slugify(text) {
     .replace(/(^-|-$)/g, "");
 }
 
-fetch("data/wonders.json")
+fetch(`data/wonders.json?t=${Date.now()}`)
   .then((response) => response.json())
   .then((data) => {
     const wonderLists = data.lists;

@@ -1,19 +1,18 @@
 {
-  "categories": [
-    {
-      "id": "languages",
-      "heading": "Languages",
-      "skills": ["[Native language]", "[Fluent language]", "[Additional language]"]
-    },
-    {
-      "id": "computer",
-      "heading": "Computer Skills",
-      "skills": ["HTML", "CSS", "JavaScript", "Git", "VS Code"]
-    },
-    {
-      "id": "other",
-      "heading": "Other",
-      "skills": ["[Skill 1]", "[Skill 2]"]
-    }
-  ]
+  "generalSkills": ["Public speaking", "Stakeholder management", "Problem solving", "Analytical thinking", "Time management"],
+  "languages": [
+    { "name": "Dutch", "level": "C2" },
+    { "name": "English", "level": "C1" },
+    { "name": "Spanish", "level": "A2" },
+    { "name": "Chinese", "level": "A1" }
+  ],
+  "skillLevels": [
+    { "name": "Python", "level": 4, "note": "I've used Python for most of my coursework and personal projects. i'm an expeet in data analysis and Machine Learning." },
+    { "name": "MATLAB", "level": 4, "note": "Matlab was the primary tool for my university coursework." },
+    { "name": "Java", "level": 3, "note": "I have experience creating small prject with java including server to client communication." },
+    { "name": "Microsoft Office", "level": 3, "note": "I have a good general understanding of Microsoft Office, including Word, Excel, and PowerPoint." },
+    { "name": "HTML/CSS", "level": 3, "note": "I have basic knowledge of HTML and CSS for web development." },
+    { "name": "SQL", "level": 2, "note": "I have basic knowledge of SQL for database management." }
+  ],
+  "practicalSkills": ["First aid", "Scuba diving"]
 }

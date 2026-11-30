@@ -44,20 +44,32 @@ collections:
     label: "Skills"
     files:
       - name: "skills"
-        label: "Skill Categories"
+        label: "Skills"
         file: "data/skills.json"
         fields:
-          - label: "Categories"
-            name: "categories"
+          - label: "General Skills (soft/professional skills)"
+            name: "generalSkills"
             widget: "list"
-            summary: "{{fields.heading}}"
+            field: { label: "Skill", name: "skill", widget: "string" }
+          - label: "Languages (spoken)"
+            name: "languages"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.level}}"
             fields:
-              - { label: "Anchor ID (lowercase, no spaces — matches the nav link)", name: "id", widget: "string" }
-              - { label: "Heading", name: "heading", widget: "string" }
-              - label: "Skills"
-                name: "skills"
-                widget: "list"
-                field: { label: "Skill", name: "skill", widget: "string" }
+              - { label: "Language", name: "name", widget: "string" }
+              - { label: "CEFR Level (A1-C2)", name: "level", widget: "string" }
+          - label: "Rated Skills (programming languages, software, etc. — shown with a dot meter)"
+            name: "skillLevels"
+            widget: "list"
+            summary: "{{fields.name}} — level {{fields.level}}"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Level (1-5 dots)", name: "level", widget: "number", value_type: "int", min: 1, max: 5 }
+              - { label: "Note (one line on how you use it)", name: "note", widget: "string" }
+          - label: "Practical Skills"
+            name: "practicalSkills"
+            widget: "list"
+            field: { label: "Skill", name: "skill", widget: "string" }
 
   - name: "certificates"
     label: "Certificates"
@@ -74,11 +86,11 @@ collections:
               - { label: "Name", name: "name", widget: "string" }
               - { label: "Issuer", name: "issuer", widget: "string" }
               - { label: "Date", name: "date", widget: "string", hint: "e.g. 2025-01" }
-              - { label: "Credential URL", name: "credentialUrl", widget: "string" }
+              - { label: "Credential URL (leave blank if there isn't one)", name: "credentialUrl", widget: "string", required: false }
               - label: "Category"
                 name: "category"
                 widget: "select"
-                options: ["computer", "other"]
+                options: ["computer", "practical"]
 
   - name: "projects"
     label: "Projects"

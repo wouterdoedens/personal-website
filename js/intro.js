@@ -1,7 +1,7 @@
 // Fills in the homepage (index.html) from the JSON files in data/.
 
 // 1. Intro text, photo, status line and CV link
-fetch("data/intro.json")
+fetch(`data/intro.json?t=${Date.now()}`)
   .then((response) => response.json())
   .then((intro) => {
     document.getElementById("profilePhoto").src = intro.profilePhoto;
@@ -11,7 +11,7 @@ fetch("data/intro.json")
   });
 
 // 2. Latest posts: the 3 newest posts, shown as cards
-fetch("data/posts.json")
+fetch(`data/posts.json?t=${Date.now()}`)
   .then((response) => response.json())
   .then((data) => {
     const container = document.getElementById("latestPosts");
@@ -38,7 +38,7 @@ fetch("data/posts.json")
   });
 
 // 3. World wonders progress, shown in the "Life" card
-fetch("data/wonders.json")
+fetch(`data/wonders.json?t=${Date.now()}`)
   .then((response) => response.json())
   .then((data) => {
     const allWonders = data.lists.flatMap((list) => list.wonders);
@@ -48,7 +48,7 @@ fetch("data/wonders.json")
   });
 
 // 4. Featured project: the first project in data/projects.json
-fetch("data/projects.json")
+fetch(`data/projects.json?t=${Date.now()}`)
   .then((response) => response.json())
   .then((data) => {
     const container = document.getElementById("featuredProject");

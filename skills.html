@@ -30,9 +30,10 @@
         <li class="nav-dropdown">
           <a href="skills.html" class="active">Skills</a>
           <ul class="dropdown-menu">
+            <li><a href="skills.html#general">General Skills</a></li>
             <li><a href="skills.html#languages">Languages</a></li>
             <li><a href="skills.html#computer">Computer</a></li>
-            <li><a href="skills.html#other">Other</a></li>
+            <li><a href="skills.html#practical">Practical Skills</a></li>
           </ul>
         </li>
       </ul>
@@ -41,9 +42,54 @@
 
   <main>
 
-    <div id="skillsSections">
-      <!-- filled in by js/skills.js: one <section> per category, with certifications nested under it -->
-    </div>
+    <section id="general" class="section">
+      <div class="container">
+        <h1><span class="path-label">~/skills</span>Skills</h1>
+        <h2>General Skills</h2>
+        <ul class="tag-list tag-list-large" id="generalSkillsList">
+          <!-- filled in by js/skills.js from data/skills.json -->
+        </ul>
+      </div>
+    </section>
+
+    <section id="languages" class="section section-alt">
+      <div class="container">
+        <h2>Languages</h2>
+        <div class="lang-skill-list" id="languagesList">
+          <!-- filled in by js/skills.js: name + CEFR level badge, one per row -->
+        </div>
+      </div>
+    </section>
+
+    <section id="computer" class="section">
+      <div class="container">
+        <h2>Computer Skills</h2>
+
+        <h3>Programming Languages</h3>
+        <div class="lang-skill-list" id="skillLevelsList">
+          <!-- filled in by js/skills.js: each with a level dot-meter + short note -->
+        </div>
+
+        <h3>Certifications</h3>
+        <ul class="cert-list" id="computerCertList">
+          <!-- filled in by js/skills.js from data/certificates.json (category: computer) -->
+        </ul>
+      </div>
+    </section>
+
+    <section id="practical" class="section section-alt">
+      <div class="container">
+        <h2>Practical Skills</h2>
+        <ul class="tag-list tag-list-large" id="practicalSkillsList">
+          <!-- filled in by js/skills.js from data/skills.json -->
+        </ul>
+
+        <h3>Certifications</h3>
+        <ul class="cert-list" id="practicalCertList">
+          <!-- filled in by js/skills.js from data/certificates.json (category: practical) -->
+        </ul>
+      </div>
+    </section>
 
   </main>
 
@@ -59,6 +105,6 @@
   </footer>
 
   <script src="js/script.js"></script>
-  <script src="js/skills.js"></script>
+  <script src="js/skills.js?v=5"></script>
 </body>
 </html>
