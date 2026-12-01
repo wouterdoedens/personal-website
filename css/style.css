@@ -223,8 +223,9 @@ a:hover {
   background: var(--color-bg-alt);
 }
 
-/* Skills page sits on the "Work" (blue) side of the site */
-#computer {
+/* Skills and Experience pages sit on the "Work" (blue) side of the site */
+#computer,
+#work {
   background: var(--color-primary-soft);
 }
 
@@ -275,37 +276,36 @@ a:hover {
   font-weight: 600;
 }
 
-/* Timeline (experience / education) */
+/* Timeline (experience / education) — card list, matching the Skills page */
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
 
 .timeline-item {
-  padding-bottom: 2rem;
-  border-left: 2px solid var(--color-border);
-  padding-left: 1.5rem;
-  margin-left: 0.5rem;
-  position: relative;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-primary);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.4rem;
 }
 
-.timeline-item::before {
-  content: "";
-  position: absolute;
-  left: -7px;
-  top: 4px;
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background: var(--color-primary);
-}
-
-.timeline-item:last-child {
-  padding-bottom: 0;
+.timeline-item h3 {
+  font-size: 1.15rem;
 }
 
 .timeline-date {
-  font-size: 0.85rem;
-  color: var(--color-text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  margin-bottom: 0.25rem;
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+  margin-bottom: 0.6rem;
 }
 
 .timeline-org {
