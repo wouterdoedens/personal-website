@@ -94,4 +94,13 @@ fetch(`data/wonders.json?t=${Date.now()}`)
       section.appendChild(wrapper);
       details.appendChild(section);
     });
+  })
+  .catch((error) => {
+    document.getElementById("progressCount").outerHTML = `
+      <p style="color: #b00020; font-weight: 600;">
+        Couldn't load wonders data: ${error.message}.
+        If the address bar doesn't say http://localhost:..., open this page through the
+        local server instead of double-clicking the file.
+      </p>
+    `;
   });

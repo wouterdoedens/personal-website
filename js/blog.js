@@ -42,4 +42,13 @@ fetch(`data/posts.json?t=${Date.now()}`)
       `;
       details.appendChild(article);
     });
+  })
+  .catch((error) => {
+    document.getElementById("postList").outerHTML = `
+      <p style="color: #b00020; font-weight: 600;">
+        Couldn't load blog posts: ${error.message}.
+        If the address bar doesn't say http://localhost:..., open this page through the
+        local server instead of double-clicking the file.
+      </p>
+    `;
   });

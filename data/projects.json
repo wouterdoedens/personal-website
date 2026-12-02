@@ -1,20 +1,12 @@
 {
   "projects": [
     {
-      "title": "[Project Name]",
-      "description": "[One or two sentences describing the project and what you used it for/learned.]",
+      "title": "Master's Thesis — MCP & GNN Models",
+      "description": "The code I used to build two models — an MCP and a GNN — for my master's thesis, plus the Explainer models that deduce the most important features for explaining traffic accidents.",
       "image": "assets/projects/placeholder.jpg",
-      "tags": ["HTML", "CSS", "JavaScript"],
+      "tags": ["Python", "Jupyter Notebook", "Graph Neural Networks", "Machine Learning"],
       "category": "personal",
-      "githubUrl": "https://github.com/your-username/project-repo"
-    },
-    {
-      "title": "[Project Name]",
-      "description": "[One or two sentences describing the project and what you used it for/learned.]",
-      "image": "assets/projects/placeholder.jpg",
-      "tags": ["Python"],
-      "category": "family-friends",
-      "githubUrl": "https://github.com/your-username/project-repo"
+      "githubUrl": "https://github.com/wouterdoedens/Thesis-project"
     }
   ]
 }

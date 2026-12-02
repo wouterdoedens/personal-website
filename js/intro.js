@@ -8,6 +8,9 @@ fetch(`data/intro.json?t=${Date.now()}`)
     document.getElementById("nowStatus").textContent = intro.currentStatus;
     document.getElementById("aboutText").textContent = intro.aboutText;
     document.getElementById("cvDownloadLink").href = intro.cvFile;
+  })
+  .catch((error) => {
+    document.getElementById("nowStatus").textContent = `Couldn't load intro data: ${error.message}`;
   });
 
 // 2. Latest posts: the 3 newest posts, shown as cards
@@ -35,6 +38,9 @@ fetch(`data/posts.json?t=${Date.now()}`)
       `;
       container.appendChild(card);
     });
+  })
+  .catch((error) => {
+    document.getElementById("latestPosts").innerHTML = `<p class="empty-note">Couldn't load posts: ${error.message}</p>`;
   });
 
 // 3. World wonders progress, shown in the "Life" card
@@ -45,6 +51,10 @@ fetch(`data/wonders.json?t=${Date.now()}`)
     const visitedCount = allWonders.filter((wonder) => wonder.visited).length;
     document.getElementById("wondersCount").textContent =
       `${visitedCount} / ${allWonders.length} seen`;
+  })
+  .catch((error) => {
+    document.getElementById("wondersCount").textContent = "—";
+    console.error("Couldn't load wonders data:", error.message);
   });
 
 // 4. Featured project: the first project in data/projects.json
@@ -72,4 +82,7 @@ fetch(`data/projects.json?t=${Date.now()}`)
         </div>
       </div>
     `;
+  })
+  .catch((error) => {
+    document.getElementById("featuredProject").innerHTML = `<p class="empty-note">Couldn't load projects: ${error.message}</p>`;
   });
