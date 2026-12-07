@@ -10,6 +10,9 @@ media_library:
 
 publish_mode: simple
 
+editor:
+  preview: false
+
 collections:
   - name: "intro"
     label: "Intro Page"
@@ -148,3 +151,4 @@ collections:
                     field: { label: "Image", name: "image", widget: "image" }
                   - { label: "Intro", name: "intro", widget: "text" }
                   - { label: "Visited?", name: "visited", widget: "boolean", default: false }
+                  - { label: "Date Visited (used to sort — most recent first)", name: "dateVisited", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false }

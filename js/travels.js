@@ -6,6 +6,17 @@ function slugify(text) {
     .replace(/(^-|-$)/g, "");
 }
 
+// Most recently visited first, within each list; not-yet-visited wonders
+// keep their original relative order at the end (sort is stable).
+function sortByRecentVisit(wonders) {
+  return [...wonders].sort((a, b) => {
+    if (a.visited && b.visited) return b.dateVisited.localeCompare(a.dateVisited);
+    if (a.visited && !b.visited) return -1;
+    if (!a.visited && b.visited) return 1;
+    return 0;
+  });
+}
+
 fetch(`data/wonders.json?t=${Date.now()}`)
   .then((response) => response.json())
   .then((data) => {
@@ -58,7 +69,7 @@ fetch(`data/wonders.json?t=${Date.now()}`)
       const grid = document.createElement("div");
       grid.className = "wonders-grid";
 
-      list.wonders.forEach((wonder) => {
+      sortByRecentVisit(list.wonders).forEach((wonder) => {
         const slug = slugify(wonder.name);
         const dotStyle = `border-color:${list.color};${wonder.visited ? `background:${list.color};` : ""}`;
 
@@ -72,18 +83,26 @@ fetch(`data/wonders.json?t=${Date.now()}`)
         notepad.appendChild(item);
 
         const card = document.createElement("article");
-        card.className = "wonder-card";
+        card.className = wonder.visited ? "wonder-card wonder-card-visited" : "wonder-card wonder-card-pending";
         card.id = slug;
         card.style.borderLeftColor = list.color;
-        card.innerHTML = `
-          <img class="card-image" src="${wonder.images[0]}" alt="${wonder.name}">
-          <div class="wonder-heading">
-            <span class="status-dot" style="${dotStyle}"></span>
-            <h3>${wonder.name}</h3>
-          </div>
-          <p class="wonder-location">${wonder.country} · ${wonder.location}</p>
-          <p>${wonder.intro}</p>
-        `;
+        card.innerHTML = wonder.visited
+          ? `
+            <img class="card-image" src="${wonder.images[0]}" alt="${wonder.name}">
+            <div class="wonder-heading">
+              <span class="status-dot" style="${dotStyle}"></span>
+              <h3>${wonder.name}</h3>
+            </div>
+            <p class="wonder-location">${wonder.country} · ${wonder.location}</p>
+            <p>${wonder.intro}</p>
+          `
+          : `
+            <div class="wonder-heading">
+              <span class="status-dot" style="${dotStyle}"></span>
+              <h3>${wonder.name}</h3>
+            </div>
+            <p class="wonder-location">${wonder.country} · ${wonder.location}</p>
+          `;
         grid.appendChild(card);
       });
 

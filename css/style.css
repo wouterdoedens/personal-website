@@ -649,8 +649,9 @@ a:hover {
 
 .wonders-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+  align-items: start;
 }
 
 .wonder-card {
@@ -660,6 +661,35 @@ a:hover {
   border-radius: var(--radius);
   padding: 1.25rem;
   scroll-margin-top: 5rem;
+}
+
+/* Visited wonders get the wide, photo-forward card */
+.wonder-card-visited {
+  grid-column: span 2;
+}
+
+.wonder-card-visited .card-image {
+  height: 220px;
+}
+
+/* Not-yet-visited wonders stay small and text-only */
+.wonder-card-pending {
+  padding: 0.85rem 1.1rem;
+}
+
+.wonder-card-pending h3 {
+  font-size: 0.95rem;
+}
+
+.wonder-card-pending .wonder-location {
+  font-size: 0.8rem;
+  margin: 0.1rem 0 0;
+}
+
+@media (max-width: 480px) {
+  .wonder-card-visited {
+    grid-column: 1 / -1;
+  }
 }
 
 .wonder-heading {
