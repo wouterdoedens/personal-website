@@ -6,13 +6,50 @@
       "color": "#2563eb",
       "lightColor": "#dbeafe",
       "wonders": [
-        { "name": "Great Wall of China", "country": "China", "location": "near Beijing", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Petra", "country": "Jordan", "location": "Ma'an", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Christ the Redeemer", "country": "Brazil", "location": "Rio de Janeiro", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Machu Picchu", "country": "Peru", "location": "Cusco Region", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": true, "dateVisited": "[YYYY-MM-DD]" },
-        { "name": "Chichen Itza", "country": "Mexico", "location": "Yucatan", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": true, "dateVisited": "[YYYY-MM-DD]" },
-        { "name": "Colosseum", "country": "Italy", "location": "Rome", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Taj Mahal", "country": "India", "location": "Agra", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" }
+        {
+          "name": "Christ the Redeemer",
+          "country": "Brazil",
+          "location": "Rio de Janeiro",
+          "images": [
+            "assets/wonders/placeholder.jpg"
+          ],
+          "intro": "[Short intro — when you went, or why it's on your list.]",
+          "visited": false,
+          "dateVisited": ""
+        },
+        {
+          "name": "Machu Picchu",
+          "country": "Peru",
+          "location": "Cusco Region",
+          "images": [
+            "assets/wonders/placeholder.jpg"
+          ],
+          "intro": "[Short intro — when you went, or why it's on your list.]",
+          "visited": true,
+          "dateVisited": "[YYYY-MM-DD]"
+        },
+        {
+          "name": "Chichen Itza",
+          "country": "Mexico",
+          "location": "Yucatan",
+          "images": [
+            "assets/wonders/placeholder.jpg"
+          ],
+          "intro": "[Short intro — when you went, or why it's on your list.]",
+          "visited": true,
+          "dateVisited": "[YYYY-MM-DD]"
+        },
+        {
+          "name": "Colosseum",
+          "country": "Italy",
+          "location": "Rome",
+          "images": [
+            "assets/wonders/placeholder.jpg"
+          ],
+          "intro": "[Short intro — when you went, or why it's on your list.]",
+          "visited": false,
+          "dateVisited": ""
+        }
       ]
     },
     {
@@ -21,13 +58,28 @@
       "color": "#7c3aed",
       "lightColor": "#ede9fe",
       "wonders": [
-        { "name": "Amazon Rainforest", "country": "South America", "location": "Amazon Basin", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Halong Bay", "country": "Vietnam", "location": "Quang Ninh", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Iguazu Falls", "country": "Argentina / Brazil", "location": "Iguazu River", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Jeju Island", "country": "South Korea", "location": "Jeju", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Komodo Island", "country": "Indonesia", "location": "Lesser Sunda Islands", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Puerto Princesa Underground River", "country": "Philippines", "location": "Palawan", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Table Mountain", "country": "South Africa", "location": "Cape Town", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": true, "dateVisited": "[YYYY-MM-DD]" }
+        {
+          "name": "Amazon Rainforest",
+          "country": "South America",
+          "location": "Amazon Basin",
+          "images": [
+            "assets/wonders/placeholder.jpg"
+          ],
+          "intro": "[Short intro — when you went, or why it's on your list.]",
+          "visited": false,
+          "dateVisited": ""
+        },
+        {
+          "name": "Iguazu Falls",
+          "country": "Argentina / Brazil",
+          "location": "Iguazu River",
+          "images": [
+            "assets/wonders/placeholder.jpg"
+          ],
+          "intro": "[Short intro — when you went, or why it's on your list.]",
+          "visited": false,
+          "dateVisited": ""
+        }
       ]
     },
     {
@@ -36,13 +88,39 @@
       "color": "#059669",
       "lightColor": "#d1fae5",
       "wonders": [
-        { "name": "Aurora Borealis (Northern Lights)", "country": "Norway", "location": "Tromsø", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Grand Canyon", "country": "United States", "location": "Arizona", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Great Barrier Reef", "country": "Australia", "location": "Queensland", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Harbor of Rio de Janeiro", "country": "Brazil", "location": "Rio de Janeiro", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Mount Everest", "country": "Nepal / Tibet", "location": "Himalayas", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Parícutin", "country": "Mexico", "location": "Michoacán", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Victoria Falls", "country": "Zambia / Zimbabwe", "location": "Zambezi River", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" }
+        {
+          "name": "Grand Canyon",
+          "country": "United States",
+          "location": "Arizona",
+          "images": [
+            "assets/wonders/placeholder.jpg"
+          ],
+          "intro": "[Short intro — when you went, or why it's on your list.]",
+          "visited": false,
+          "dateVisited": ""
+        },
+        {
+          "name": "Great Barrier Reef",
+          "country": "Australia",
+          "location": "Queensland",
+          "images": [
+            "assets/wonders/placeholder.jpg"
+          ],
+          "intro": "[Short intro — when you went, or why it's on your list.]",
+          "visited": false,
+          "dateVisited": ""
+        },
+        {
+          "name": "Harbor of Rio de Janeiro",
+          "country": "Brazil",
+          "location": "Rio de Janeiro",
+          "images": [
+            "assets/wonders/placeholder.jpg"
+          ],
+          "intro": "[Short intro — when you went, or why it's on your list.]",
+          "visited": false,
+          "dateVisited": ""
+        }
       ]
     },
     {
@@ -52,13 +130,17 @@
       "lightColor": "#fde8c8",
       "honorableMention": true,
       "wonders": [
-        { "name": "Great Pyramid of Giza", "country": "Egypt", "location": "Giza", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": true, "dateVisited": "[YYYY-MM-DD]" },
-        { "name": "Hanging Gardens of Babylon", "country": "Iraq", "location": "Babylon", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Temple of Artemis", "country": "Turkey", "location": "Ephesus", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Statue of Zeus at Olympia", "country": "Greece", "location": "Olympia", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Mausoleum at Halicarnassus", "country": "Turkey", "location": "Bodrum", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Colossus of Rhodes", "country": "Greece", "location": "Rhodes", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" },
-        { "name": "Lighthouse of Alexandria", "country": "Egypt", "location": "Alexandria", "images": ["assets/wonders/placeholder.jpg"], "intro": "[Short intro — when you went, or why it's on your list.]", "visited": false, "dateVisited": "" }
+        {
+          "name": "Mausoleum at Halicarnassus",
+          "country": "Turkey",
+          "location": "Bodrum",
+          "images": [
+            "assets/wonders/placeholder.jpg"
+          ],
+          "intro": "I was in London where I found out some parts of the Mausoleum are in the British Museum",
+          "visited": false,
+          "dateVisited": "2026-12-07"
+        }
       ]
     }
   ]
